@@ -1,7 +1,7 @@
  ### Hi 👋, my name is MD Tahsin Islam Chowdhury
 #### Web Developer 
 
-![Web Developer](Elegant Full Stack Developer Banner-1.png)
+![Web Developer](https://github.com/mdtahsinislam/mdtahsinislam/blob/main/Elegant%20Full%20Stack%20Developer%20Banner-1.png?raw=true)
 
 💻I am a Full Stack Developer Experienced in | JavaScript | React | Node.js | Express.js | MongoDB | Nextjs | TypeScript 🚀 Passionate about building full-stack web applications .
 
