@@ -108,3 +108,17 @@
 
 
 -->
+
+## 📊 GitHub Stats
+
+ Swap in your own GitHub Action-generated SVG/PNG or a reliable mirror if needed 
+<p align="left">
+  <img src="https://img.shields.io/github/followers/mdtahsinislam?label=Followers&style=for-the-badge" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/mdtahsinislam?affiliations=OWNER&label=Total%20Stars&style=for-the-badge" alt="GitHub Stars"/>
+</p>
+
+ Previous third-party widgets (often rate-limited/down):
+![GitHub Metrics](https://github-readme-stats.vercel.app/api?username=mdtahsinislam&show_icons=true&theme=radical)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Streak](https://streak-stats.vercel.app/?user=mdtahsinislam&theme=tokyonight)](https://git.io/streak-stats)
+
