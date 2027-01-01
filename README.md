@@ -1,104 +1,110 @@
-### Hi 👋, I'm **MD Tahsin Islam Chowdhury**
-#### Full Stack Web Developer | Building modern web applications
+ ### Hi 👋, my name is MD Tahsin Islam Chowdhury
+#### Web Developer 
+ 
+![Web Developer](https://github.com/mdtahsinislam/mdtahsinislam/blob/main/Elegant%20Full%20Stack%20Developer%20Banner-1.png?raw=true)
+
+💻I am a Full Stack Developer Experienced in | JavaScript | React | Node.js | Express.js | MongoDB | Nextjs | TypeScript | Prisma | PostgreSQL | Exploring AI-Integrated RAG & LLM Systems 🚀 Passionate about building full-stack web applications .
+
+## 🧑‍💻 Coding Vibes
+<div align="center" style="min-height:150px; width:auto;">
+  <img src="https://i.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.webp" width="480" alt="Coding in action"/>
+</div>
+
+## 🧠 Skills
 
 <p align="center">
-  <img src="https://github.com/mdtahsinislam/mdtahsinislam/blob/main/Elegant%20Full%20Stack%20Developer%20Banner-1.png?raw=true" alt="Full Stack Developer Banner" width="100%"/>
+  <!-- Vue.js -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="60" height="60"/>
+  &nbsp;&nbsp;
+  <!-- React -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="60" height="60"/>
+  &nbsp;&nbsp;
+  <!-- JavaScript -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="60" height="60"/>
+  &nbsp;&nbsp;
+  <!-- HTML5 -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="60" height="60"/>
+  &nbsp;&nbsp;
+  <!-- Tailwind CSS -->
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="60" height="60"/>
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"/>
+  <img width="12"/>
+  <!-- Next.js -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="60" height="60" style="filter: invert(1);"/>
+  &nbsp;&nbsp;
+  <!-- TypeScript -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="60" height="60"/>
 </p>
 
----
+<!-- -  I'm currently working on this page. -->
+- 🔭 I'm currently learning Nextjs, TypeScript
+- 💬 Ask me about Web Development
 
-### 🚀 About Me
+📫 Reach Me 
 
-💻 Full Stack Developer experienced in **JavaScript**, **React**, **Node.js**, **Express.js**, **MongoDB**, **Next.js**, **TypeScript**, **Prisma**, and **PostgreSQL**.
+- 📱 Phone: **+8801610245487 (WhatsApp)**
 
-I'm currently exploring **AI-Integrated RAG & LLM Systems** and passionate about building clean, scalable, and user-focused full-stack applications.
+- 📧 Email: **mdtahsinislam334@gmail.com**
 
-- 🔭 Currently learning: **Next.js** & **TypeScript**
-- 💬 Ask me about: Web Development, Full Stack Architecture, Modern JS Frameworks
-- ⚡ Specialty: I can **learn anything fast and make it work**
-- 🌱 Always open to collaboration and new challenges
+- 🌐 More about me Portfolio: **https://protfoliow-eta.vercel.app/**
 
----
+- 💼 LinkedIn: **https://www.linkedin.com/in/mdtahsinislamchowdhury/**
 
-### 🧠 Tech Stack
+- 🐙 GitHub: **https://github.com/mdtahsinislam**
 
-#### Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind" />
-</p>
+- ⭐ My specialty is I can **learn anything fast and make it work**
 
-#### Backend & Database
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,firebase" />
-</p>
+## 📱 Find me on
 
-#### Tools & Others
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,figma" />
-</p>
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mdtahsinislam&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdtahsinislam&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.vercel.app/?user=mdtahsinislam&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mdtahsinislam&theme=radical&no-frame=true&no-bg=false&margin-w=15&column=7" alt="GitHub Trophies" />
-</p>
-
----
-
-### 📫 Connect With Me
-
-<p align="left">
-  <a href="https://protfoliow-eta.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
+<div align="left">
+  <a href="https://www.facebook.com/mdtahsin.tahsin.1481" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="42" height="30" alt="facebook logo"/>
   </a>
   <a href="https://www.linkedin.com/in/mdtahsinislamchowdhury/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="42" height="30" alt="linkedin logo"/>
   </a>
   <a href="mailto:mdtahsinislam334@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="42" height="30" alt="gmail logo"/>
   </a>
-  <a href="https://wa.me/8801610245487" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-  </a>
-  <a href="https://github.com/mdtahsinislam" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.facebook.com/mdtahsin.tahsin.1481" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-</p>
+</div>
 
-**Phone:** +880 1610-245487 (WhatsApp)  
-**Email:** mdtahsinislam334@gmail.com  
-**Portfolio:** [protfoliow-eta.vercel.app](https://protfoliow-eta.vercel.app/)
+## 📊 GitHub Stats
 
----
+![GitHub Metrics](https://github-readme-stats.vercel.app/api?username=mdtahsinislam&show_icons=true&theme=radical)
 
-### ✨ Let's Build Something Great Together
 
-Feel free to reach out if you want to collaborate, discuss ideas, or just say hi!
+<!-- ## 🏆 GitHub Trophies ![trophy](https://github-profile-trophy.vercel.app/?username=mdtahsinislam&theme=gruvbox&no-frame=true&margin-w=15)
+![trophy](https://github-profile-trophy.vercel.app/?username=mdtahsinislam&theme=gruvbox&no-frame=true)-->
 
-<p align="center">
-  <img src="https://i.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.webp" width="400" alt="Coding vibes"/>
-</p>
 
----
+## 💻 Most Used Languages
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mdtahsinislam&style=flat-square&color=blueviolet" alt="Profile Views"/>
-</p>
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+
+## 🔥 GitHub Streak
+[![GitHub Streak](https://streak-stats.vercel.app/?user=mdtahsinislam&theme=tokyonight)](https://git.io/streak-stats)
+
+
+<!--![GitHub Streak](https://streak-stats.demolab.com/?user=mdtahsinislam&theme=tokyonight)
+
+
+
+## 🏆 GitHub Trophies  
+![trophy](https://github-profile-trophy.vercel.app/?username=mdtahsinislam&theme=gruvbox&no-frame=true&margin-w=15)
+![Trophies](https://github-profile-trophy.vercel.app/?username=mdtahsinislam&theme=onedark&no-frame=true&margin-w=15)
+
+## 🔥 GitHub Streak  
+[![GitHub Streak](https://streak-stats.vercel.app/?user=mdtahsinislam&theme=tokyonight)](https://git.io/streak-stats)
+
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mdtahsinislam&show_icons=true&theme=radical)
+
+
+-->
