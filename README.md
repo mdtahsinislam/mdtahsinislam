@@ -13,6 +13,8 @@
 ## 🧠 Skills
 
 <p align="center">
+
+ 
   <!-- Vue.js -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="60" height="60"/>
   &nbsp;&nbsp;
@@ -109,16 +111,20 @@
 
 -->
 
+
 ## 📊 GitHub Stats
 
- Swap in your own GitHub Action-generated SVG/PNG or a reliable mirror if needed 
-<p align="left">
-  <img src="https://img.shields.io/github/followers/mdtahsinislam?label=Followers&style=for-the-badge" alt="GitHub Followers"/>
-  <img src="https://img.shields.io/github/stars/mdtahsinislam?affiliations=OWNER&label=Total%20Stars&style=for-the-badge" alt="GitHub Stars"/>
-</p>
-
- Previous third-party widgets (often rate-limited/down):
+<!-- Primary (may occasionally rate-limit/time out) -->
 ![GitHub Metrics](https://github-readme-stats.vercel.app/api?username=mdtahsinislam&show_icons=true&theme=radical)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
-[![GitHub Streak](https://streak-stats.vercel.app/?user=mdtahsinislam&theme=tokyonight)](https://git.io/streak-stats)
 
+<!-- Alternative mirror if vercel.app returns broken images:
+![GitHub Metrics](https://github-readme-stats.demolab.com/api?username=mdtahsinislam&show_icons=true&theme=radical)
+-->
+
+## 💻 Most Used Languages
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight)](https://github.com/mdtahsinislam)
+
+## 🔥 GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=mdtahsinislam&theme=tokyonight)](https://streak-stats.demolab.com/?user=mdtahsinislam)
