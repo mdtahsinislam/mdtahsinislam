@@ -88,7 +88,13 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight&hide_border=true)
 
+## 📊 GitHub Stats
 
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdtahsinislam&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mdtahsinislam&theme=tokyonight)
 
 
 ## 🔥 GitHub Streak
