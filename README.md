@@ -111,19 +111,14 @@
 
 -->
 
-
 ## 📊 GitHub Stats
 
-<!-- Primary (may occasionally rate-limit/time out) -->
-![GitHub Metrics](https://github-readme-stats.vercel.app/api?username=mdtahsinislam&show_icons=true&theme=radical)
-
-<!-- Alternative mirror if vercel.app returns broken images:
 ![GitHub Metrics](https://github-readme-stats.demolab.com/api?username=mdtahsinislam&show_icons=true&theme=radical)
--->
 
 ## 💻 Most Used Languages
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight)](https://github.com/mdtahsinislam)
+[![Top Langs](https://github-readme-stats.demolab.com/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight)](https://github.com/mdtahsinislam)
+
 
 ## 🔥 GitHub Streak
 
