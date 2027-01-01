@@ -137,6 +137,4 @@
 [![GitHub Streak](https://streak-stats.demolab.com/?user=mdtahsinislam&theme=tokyonight&hide_border=true)](https://github.com/mdtahsinislam)
 
 
-## 🔥 GitHub Streak
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=mdtahsinislam&theme=tokyonight)](https://streak-stats.demolab.com/?user=mdtahsinislam)
