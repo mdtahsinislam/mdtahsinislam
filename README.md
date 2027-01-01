@@ -121,6 +121,22 @@
 
 [![Top Langs](https://github-readme-stats.demolab.com/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight)](https://github.com/mdtahsinislam)
 
+
+<!--change--->
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mdtahsinislam&show_icons=true&theme=tokyonight&hide_border=true)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtahsinislam&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🔥 GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=mdtahsinislam&theme=tokyonight&hide_border=true)](https://github.com/mdtahsinislam)
+
+
 ## 🔥 GitHub Streak
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=mdtahsinislam&theme=tokyonight)](https://streak-stats.demolab.com/?user=mdtahsinislam)
